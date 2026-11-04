@@ -1,31 +1,4 @@
 export const organizadores_gestion_2026 = [
-    {
-    name: "Ayoze Pérez Felipe",
-    image: "/images/organizadores/ayoze_perez.png",
-    categories: ["Coordinador", "Electrónica"],
-    social: [
-      {
-        tag: "Linkedin",
-        url: "https://www.linkedin.com/in/ayoze-p%C3%A9rez-felipe-613538290",
-      },
-      {
-        tag: "ContactMail",
-        url: "alu0101745732@ull.edu.es",
-      },
-      {
-        tag: "Telegram",
-        url: "http://t.me/Aperfel",
-      },
-      {
-        tag: "Instagram",
-        url: "https://www.instagram.com/aperfel11",
-      },
-      {
-        tag: "Twitter",
-        url: "https://x.com/aperfel11",
-      },
-    ],
-  },
   {
     name: "Enrique Gómez Díaz",
     image: "/images/organizadores/enrique_gomez.png",
@@ -48,8 +21,8 @@ export const organizadores_gestion_2026 = [
         url: "https://www.instagram.com/diazenriquegomez",
       },
       {
-        tag: "Twitter",
-        url: "https://x.com/_enrike___",
+        tag: "Web",
+        url: "https://enriquegd08.github.io/enrique-portfolio/",
       },
     ],
   },
