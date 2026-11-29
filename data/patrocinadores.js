@@ -1,3 +1,11 @@
+/**
+ * JTI - Jornadas Técnicas de Ingeniería
+ *
+ * @author Enrique Gómez Díaz
+ * @date 29/11/2026
+ * @brief Patrocinadores y colaboradores de la VIII edición.
+ */
+
 export const patrocinadores = [
   {
     src: "/images/patrocinadores/datax_intelligence.png",
@@ -7,22 +15,29 @@ export const patrocinadores = [
     types: "diamante",
   },
   {
-    src: "/images/patrocinadores/terclima.png",
-    alt: "Terclima",
+    src: "/images/patrocinadores/cabildo_tenerife.png",
+    alt: "Cabildo de Tenerife",
     width: 1000,
     height: 1000,
     types: "diamante",
   },
   {
-    src: "/images/patrocinadores/atos.png",
-    alt: "Atos",
+    src: "/images/patrocinadores/fecam.png",
+    alt: "FECAM",
+    width: 1000,
+    height: 1000,
+    types: "diamante",
+  },
+  {
+    src: "/images/patrocinadores/arquimea.svg",
+    alt: "Arquimea",
     width: 1000,
     height: 1000,
     types: "platino",
   },
   {
-    src: "/images/patrocinadores/fecam.png",
-    alt: "FECAM",
+    src: "/images/patrocinadores/inetel.png",
+    alt: "Inetel",
     width: 1000,
     height: 1000,
     types: "platino",
@@ -30,13 +45,6 @@ export const patrocinadores = [
   {
     src: "/images/patrocinadores/tagua.png",
     alt: "Tagua",
-    width: 1000,
-    height: 1000,
-    types: "platino",
-  },
-  {
-    src: "/images/patrocinadores/tecalliance.png",
-    alt: "TecAlliance",
     width: 1000,
     height: 1000,
     types: "platino",
@@ -77,22 +85,8 @@ export const patrocinadores = [
     types: "oro",
   },
   {
-    src: "/images/patrocinadores/cenit.png",
-    alt: "CENIT",
-    width: 1000,
-    height: 1000,
-    types: "oro",
-  },
-  {
-    src: "/images/patrocinadores/codebay.png",
-    alt: "Codebay",
-    width: 1000,
-    height: 1000,
-    types: "oro",
-  },
-  {
-    src: "/images/patrocinadores/coitic.png",
-    alt: "Colegio Profesional de Ingenieros Técnicos en Informática de Canarias",
+    src: "/images/patrocinadores/catedra_incibe.png",
+    alt: "Cátedra en Ciberseguridad INCIBE",
     width: 1000,
     height: 1000,
     types: "oro",
@@ -105,22 +99,36 @@ export const patrocinadores = [
     types: "oro",
   },
   {
-    src: "/images/patrocinadores/eave.png",
-    alt: "EAVE",
+    src: "/images/patrocinadores/expero.png",
+    alt: "Expero",
     width: 1000,
     height: 1000,
     types: "oro",
   },
   {
-    src: "/images/patrocinadores/inetel.png",
-    alt: "Inetel",
+    src: "/images/patrocinadores/lean_mind.png",
+    alt: "Lean Mind",
     width: 1000,
     height: 1000,
     types: "oro",
   },
   {
-    src: "/images/patrocinadores/metrotenerife.png",
-    alt: "Metrotenerife",
+    src: "/images/patrocinadores/omnia_infosys.png",
+    alt: "Omnia Infosys",
+    width: 1000,
+    height: 1000,
+    types: "oro",
+  },
+  {
+    src: "/images/patrocinadores/globalan.png",
+    alt: "07 Globalan",
+    width: 1000,
+    height: 1000,
+    types: "oro",
+  },
+  {
+    src: "/images/patrocinadores/nartex.png",
+    alt: "Nartex Software",
     width: 1000,
     height: 1000,
     types: "oro",
@@ -135,20 +143,6 @@ export const patrocinadores = [
   {
     src: "/images/patrocinadores/escuela_superior_de_ingenieria_y_tecnologia.png",
     alt: "ESIT",
-    width: 1000,
-    height: 1000,
-    types: "colaborador",
-  },
-  {
-    src: "/images/patrocinadores/cabildo_tenerife.png",
-    alt: "Cabildo de Tenerife",
-    width: 1000,
-    height: 1000,
-    types: "colaborador",
-  },
-  {
-    src: "/images/patrocinadores/catedra_incibe.png",
-    alt: "Cátedra en Ciberseguridad INCIBE",
     width: 1000,
     height: 1000,
     types: "colaborador",

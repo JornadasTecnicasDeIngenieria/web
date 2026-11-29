@@ -43,7 +43,7 @@ const FAQs = () => {
           <DescriptionText>
             Tendrán lugar en la Escuela Superior de Ingeniería y Tecnología de
             la ULL. El evento se desarrollará en la planta baja del edificio,
-            donde habrán varios puestos de información. El plano de situación se
+            donde habrá varios puestos de información. El plano de situación se
             puede encontrar en la sección Stands.
           </DescriptionText>
           <br />
@@ -65,7 +65,7 @@ const FAQs = () => {
             <Highlight>3. ¿Cuándo serán?</Highlight>
           </DescriptionText>
           <DescriptionText>
-            Las VIII JTI se celebrarán el martes 10 y el miércoles 11 de
+            Las VIII JTI se celebrarán el jueves 10 y el viernes 11 de
             diciembre de 2026. ¡Apúntalos en tu calendario!
           </DescriptionText>
           <br />
@@ -124,7 +124,7 @@ const FAQs = () => {
             Las Jornadas Técnicas de Ingeniería llevan celebrándose desde el año
             2019. A causa del coronavirus, la edición 2020 no se pudo celebrar y
             la 2021 fue completamente online, pero estos últimos cuatro años las
-            JTI han vuelto a ser presenciales y han sido todo un éxito. ¡Qué
+            JTI han vuelto a ser presenciales y han sido todo un éxito. ¡Que
             esperamos que se repita en esta octava edición!
           </DescriptionText>
           <br />

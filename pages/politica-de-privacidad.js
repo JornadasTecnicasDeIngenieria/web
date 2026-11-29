@@ -56,7 +56,7 @@ const Privacidad = () => {
             <p>
               Asimismo, la ULL tratará los datos identificativos y de contacto
               de los participantes en los sorteos y/o actividades propuestas en
-              el vento que resulten necesarios para dicha participación, con la
+              el evento que resulten necesarios para dicha participación, con la
               finalidad de posibilitar la misma.
             </p>
           </Section>
@@ -71,7 +71,7 @@ const Privacidad = () => {
                 del evento.
               </li>
               <li>
-                Promocionar del evento en redes sociales, plataformas, página
+                Promocionar el evento en redes sociales, plataformas, página
                 web, etc., mediante la difusión de su nombre y apellidos, así
                 como el puesto o cargo que desempeña.
               </li>
@@ -198,7 +198,7 @@ const Privacidad = () => {
               sus datos, ante la Universidad de La Laguna a través del
               procedimiento electrónico habilitado al efecto y disponible en la
               Sede electrónica de la ULL en el siguiente enlace:
-              https://sede.ull.es/ecivilis- site/catalog/showProcedure/230, o
+              https://sede.ull.es/ecivilis-site/catalog/showProcedure/230, o
               dirigiendo un email al Delegado de Protección de Datos.
             </p>
           </Section>

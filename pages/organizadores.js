@@ -4,10 +4,15 @@ import { Container } from "@mui/material";
 import Layout from "@components/layouts/MainLayout";
 
 import { organizadores_gestion_2026 } from "data/organizadores_gestion_2026";
-import { organizadores_gestion } from "data/organizadores_gestion";
-import { organizadores_empresas } from "data/organizadores_empresas";
-import { organizadores_actividades } from "data/organizadores_actividades";
-import { organizadores_diseno_redes_sociales } from "data/organizadores_diseno_redes_sociales";
+import { organizadores_empresas_2026 } from "data/organizadores_empresas_2026";
+import { organizadores_actividades_2026 } from "data/organizadores_actividades_2026";
+import { organizadores_diseno_redes_sociales_2026 } from "data/organizadores_diseno_redes_sociales_2026";
+import {
+  organizadores_gestion,
+  organizadores_empresas,
+  organizadores_actividades,
+  organizadores_diseno_redes_sociales,
+} from "data/organizadores_anteriores";
 
 const Organizadores = () => {
   return (
@@ -23,7 +28,56 @@ const Organizadores = () => {
           <AlignedDiv>
             <Cards organizadores={organizadores_gestion_2026} />
           </AlignedDiv>
-          <br/>
+          <br />
+
+          <AlignedDiv>
+            <Hexagons>
+              <HexagonB>⬢</HexagonB>
+              <HexagonO>⬢</HexagonO>
+              <HexagonY>⬢</HexagonY>
+            </Hexagons>
+          </AlignedDiv>
+          <AlignedDiv>
+            <Category>Empresas</Category>
+          </AlignedDiv>
+          <br />
+          <AlignedDiv>
+            <Cards organizadores={organizadores_empresas_2026} />
+          </AlignedDiv>
+          <br />
+
+          <AlignedDiv>
+            <Hexagons>
+              <HexagonB>⬢</HexagonB>
+              <HexagonO>⬢</HexagonO>
+              <HexagonY>⬢</HexagonY>
+            </Hexagons>
+          </AlignedDiv>
+          <AlignedDiv>
+            <Category>Actividades</Category>
+          </AlignedDiv>
+          <br />
+          <AlignedDiv>
+            <Cards organizadores={organizadores_actividades_2026} />
+          </AlignedDiv>
+          <br />
+
+          <AlignedDiv>
+            <Hexagons>
+              <HexagonB>⬢</HexagonB>
+              <HexagonO>⬢</HexagonO>
+              <HexagonY>⬢</HexagonY>
+            </Hexagons>
+          </AlignedDiv>
+          <AlignedDiv>
+            <Category>Diseño y Redes Sociales</Category>
+          </AlignedDiv>
+          <br />
+          <AlignedDiv>
+            <Cards organizadores={organizadores_diseno_redes_sociales_2026} />
+          </AlignedDiv>
+          <br />
+
           <AlignedDiv>
             <Title>Organizadores (Edición VII)</Title>
           </AlignedDiv>

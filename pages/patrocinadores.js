@@ -7,15 +7,10 @@ import Image from "next/image";
 
 const Patrocinadores = () => {
   const incibeLogos = patrocinadores.filter(
-    (p) =>
-      p.alt.includes("INCIBE") ||
-      p.alt.includes("Cátedra en Ciberseguridad INCIBE"),
+    (p) => p.types === "colaborador" && p.alt.includes("INCIBE"),
   );
   const otherColaboradores = patrocinadores.filter(
-    (p) =>
-      p.types === "colaborador" &&
-      !p.alt.includes("INCIBE") &&
-      !p.alt.includes("Cátedra en Ciberseguridad INCIBE"),
+    (p) => p.types === "colaborador" && !p.alt.includes("INCIBE"),
   );
 
   const renderCategory = (type) => {

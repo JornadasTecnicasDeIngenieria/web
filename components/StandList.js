@@ -25,7 +25,7 @@ export const FirstDayStandList = ({ content }) => {
       <ScrollableTable>
         <tbody>
           <tr>
-            <TitleTH colSpan={5}>Miércoles 10 de diciembre</TitleTH>
+            <TitleTH colSpan={5}>Jueves 10 de diciembre</TitleTH>
           </tr>
           <tr>
             <th></th>
@@ -59,7 +59,7 @@ export const SecondDayStandList = ({ content }) => {
       <ScrollableTable>
         <tbody>
           <tr>
-            <TitleTH colSpan={5}>Jueves 11 de diciembre</TitleTH>
+            <TitleTH colSpan={5}>Viernes 11 de diciembre</TitleTH>
           </tr>
           <tr>
             <th></th>
