@@ -112,7 +112,7 @@ export const stands = [
       },
       {
         ingenieria: "quimica",
-        value: true,
+        value: false,
       },
     ],
     d1_practicas: true,
