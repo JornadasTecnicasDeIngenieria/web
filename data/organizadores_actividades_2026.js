@@ -224,4 +224,10 @@ export const organizadores_actividades_2026 = [
       },
     ],
   },
+  {
+    name: "Laura Nazaret Ruiz Ferreira",
+    image: "/images/organizadores/placeholder.png",
+    categories: ["Química"],
+    social: [],
+  },
 ];
