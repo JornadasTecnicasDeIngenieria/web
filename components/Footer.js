@@ -7,6 +7,7 @@ import Link from "next/link";
 import styled from "@emotion/styled";
 import StyledLink from "@components/StyledLink";
 import { SvgIcon, createSvgIcon } from "@mui/material";
+import { CONTACT_EMAIL, EVENT_NAME, FIRST_YEAR } from "data/config";
 
 const TwitterNewIcon = createSvgIcon(
   <svg
@@ -99,7 +100,7 @@ const Footer = () => {
         </StyledLink>
       </Stack>
       <AlignedDiv>
-        <DescriptionText>jtiesit@ull.edu.es</DescriptionText>
+        <DescriptionText>{CONTACT_EMAIL}</DescriptionText>
       </AlignedDiv>
       <Link href={`/politica-de-privacidad`} legacyBehavior>
         <PrivacyPolicy>
@@ -109,7 +110,7 @@ const Footer = () => {
         </PrivacyPolicy>
       </Link>
       <Typography align="center" color="common.white">
-        © 2019 - {new Date().getFullYear()}, Jornadas Técnicas de Ingeniería
+        © {FIRST_YEAR} - {new Date().getFullYear()}, {EVENT_NAME}
       </Typography>
     </Box>
   );

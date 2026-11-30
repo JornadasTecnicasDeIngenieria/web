@@ -9,6 +9,7 @@ import {
   CreateStandList,
 } from "@components/StandList";
 import { stands } from "data/stands";
+import { VENUE_SHORT_NAME } from "data/config";
 
 const Stands = () => {
   return (
@@ -29,10 +30,11 @@ const Stands = () => {
           </AlignedDiv>
           <DescriptionText>
             Los Stands son el núcleo del evento. En estos puestos, las empresas
-            podrán tener un contacto directo y estrecho con los alumnos de la
-            ESIT, brindándoles la oportunidad de informar al estudiantado
-            universitario de las ingenierías acerca de su actividad, perfiles
-            profesionales que demandan, funcionamiento de la empresa...
+            podrán tener un contacto directo y estrecho con los alumnos de la{" "}
+            {VENUE_SHORT_NAME}, brindándoles la oportunidad de informar al
+            estudiantado universitario de las ingenierías acerca de su
+            actividad, perfiles profesionales que demandan, funcionamiento de la
+            empresa...
           </DescriptionText>
           <DescriptionText>
             En estos stands, las empresas tendrán libertad de organización para

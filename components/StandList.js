@@ -1,4 +1,5 @@
 import styled from "@emotion/styled";
+import { DAY_ONE_LABEL, DAY_TWO_LABEL } from "data/config";
 
 const SvgData = ({ ingenieria, value }) => {
   const imagePath = `/images/stands/ingenierias/${ingenieria}${value ? "" : "_no"}.svg`;
@@ -25,7 +26,7 @@ export const FirstDayStandList = ({ content }) => {
       <ScrollableTable>
         <tbody>
           <tr>
-            <TitleTH colSpan={5}>Jueves 10 de diciembre</TitleTH>
+            <TitleTH colSpan={5}>{DAY_ONE_LABEL}</TitleTH>
           </tr>
           <tr>
             <th></th>
@@ -59,7 +60,7 @@ export const SecondDayStandList = ({ content }) => {
       <ScrollableTable>
         <tbody>
           <tr>
-            <TitleTH colSpan={5}>Viernes 11 de diciembre</TitleTH>
+            <TitleTH colSpan={5}>{DAY_TWO_LABEL}</TitleTH>
           </tr>
           <tr>
             <th></th>

@@ -2,6 +2,17 @@ import Layout from "@components/layouts/MainLayout";
 import styled from "@emotion/styled";
 import { Container } from "@mui/material";
 import Grid from "@mui/material/GridLegacy";
+import {
+  CONTACT_EMAIL,
+  EDITION,
+  EDITION_ORDINAL,
+  EVENT_DATES_WEEKDAYS,
+  EVENT_NAME,
+  FIRST_YEAR,
+  VENUE_MAP_URL,
+  VENUE_NAME,
+  VENUE_SHORT_NAME,
+} from "data/config";
 
 const FAQs = () => {
   return (
@@ -21,19 +32,17 @@ const FAQs = () => {
             </Hexagons>
           </AlignedDiv>
           <DescriptionText>
-            <Highlight>
-              1. ¿Qué son las Jornadas Técnicas de Ingeniería (JTI)?
-            </Highlight>
+            <Highlight> 1. ¿Qué son las {EVENT_NAME} (JTI)? </Highlight>
           </DescriptionText>
           <DescriptionText>
             Son un evento anual y de libre acceso organizado por el alumnado de
-            distintas ingenierías que tiene lugar en la Escuela Superior de
-            Ingeniería y Tecnología. Las JTI proporcionan una gran oportunidad
-            para conocer la realidad del mundo laboral gracias a los stands de
-            las empresas que acuden al evento, por lo que resultan especialmente
-            interesantes para los estudiantes de ingenierías y ciclos de
-            informática o industriales. Además, cuentan con una gran cantidad de
-            actividades y sorteos. ¡No te las puedes perder!
+            distintas ingenierías que tiene lugar en la {VENUE_NAME}. Las JTI
+            proporcionan una gran oportunidad para conocer la realidad del mundo
+            laboral gracias a los stands de las empresas que acuden al evento,
+            por lo que resultan especialmente interesantes para los estudiantes
+            de ingenierías y ciclos de informática o industriales. Además,
+            cuentan con una gran cantidad de actividades y sorteos. ¡No te las
+            puedes perder!
           </DescriptionText>
           <br />
           <br />
@@ -41,15 +50,15 @@ const FAQs = () => {
             <Highlight>2. ¿Dónde tendrán lugar?</Highlight>
           </DescriptionText>
           <DescriptionText>
-            Tendrán lugar en la Escuela Superior de Ingeniería y Tecnología de
-            la ULL. El evento se desarrollará en la planta baja del edificio,
-            donde habrá varios puestos de información. El plano de situación se
-            puede encontrar en la sección Stands.
+            Tendrán lugar en la {VENUE_NAME} de la ULL. El evento se
+            desarrollará en la planta baja del edificio, donde habrá varios
+            puestos de información. El plano de situación se puede encontrar en
+            la sección Stands.
           </DescriptionText>
           <br />
           <AlignedDiv>
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.8843542963173!2d-16.324075784507027!3d28.483029197581732!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc41cda3fa06883d%3A0x16fb5f572e86cb7f!2sEscuela%20Superior%20de%20Ingenier%C3%ADa%20y%20Tecnolog%C3%ADa!5e0!3m2!1ses!2ses!4v1644091084494!5m2!1ses!2ses"
+              src={VENUE_MAP_URL}
               width="500"
               height="375"
               style={{ border: 0 }}
@@ -65,8 +74,8 @@ const FAQs = () => {
             <Highlight>3. ¿Cuándo serán?</Highlight>
           </DescriptionText>
           <DescriptionText>
-            Las VIII JTI se celebrarán el jueves 10 y el viernes 11 de
-            diciembre de 2026. ¡Apúntalos en tu calendario!
+            Las {EDITION} JTI se celebrarán {EVENT_DATES_WEEKDAYS}. ¡Apúntalos
+            en tu calendario!
           </DescriptionText>
           <br />
           <br />
@@ -74,10 +83,9 @@ const FAQs = () => {
             <Highlight>4. ¿Necesito comprar entrada?</Highlight>
           </DescriptionText>
           <DescriptionText>
-            Las Jornadas Técnicas de Ingeniería son un evento gratuito y de
-            libre acceso, por lo que cualquier persona puede asistir al evento
-            sin realizar ningún tipo de pago o reserva, incluidas aquellas
-            ajenas a la Universidad.
+            Las {EVENT_NAME} son un evento gratuito y de libre acceso, por lo
+            que cualquier persona puede asistir al evento sin realizar ningún
+            tipo de pago o reserva, incluidas aquellas ajenas a la Universidad.
           </DescriptionText>
           <br />
           <br />
@@ -85,8 +93,8 @@ const FAQs = () => {
             <Highlight>5. ¿Qué ingenierías participan?</Highlight>
           </DescriptionText>
           <DescriptionText>
-            Las Jornadas Técnicas de Ingeniería se organizan en torno a los
-            cuatro grados de ingeniería que se imparten en la ESIT: Ingeniería
+            Las {EVENT_NAME} se organizan en torno a los cuatro grados de
+            ingeniería que se imparten en la {VENUE_SHORT_NAME}: Ingeniería
             Electrónica Industrial y Automática, Ingeniería Química Industrial,
             Ingeniería Mecánica e Ingeniería Informática.
           </DescriptionText>
@@ -97,9 +105,9 @@ const FAQs = () => {
           </DescriptionText>
           <DescriptionText>
             Aunque estén destinadas principalmente al alumnado de las distintas
-            ingenierías, las Jornadas Técnicas de Ingeniería son de libre
-            acceso, por lo que cualquier persona interesada puede asistir aunque
-            sea ajena a la Universidad.
+            ingenierías, las {EVENT_NAME} son de libre acceso, por lo que
+            cualquier persona interesada puede asistir aunque sea ajena a la
+            Universidad.
           </DescriptionText>
           <br />
           <br />
@@ -121,11 +129,11 @@ const FAQs = () => {
             </Highlight>
           </DescriptionText>
           <DescriptionText>
-            Las Jornadas Técnicas de Ingeniería llevan celebrándose desde el año
-            2019. A causa del coronavirus, la edición 2020 no se pudo celebrar y
-            la 2021 fue completamente online, pero estos últimos cuatro años las
-            JTI han vuelto a ser presenciales y han sido todo un éxito. ¡Que
-            esperamos que se repita en esta octava edición!
+            Las {EVENT_NAME} llevan celebrándose desde el año {FIRST_YEAR}. A
+            causa del coronavirus, la edición 2020 no se pudo celebrar y la 2021
+            fue completamente online, pero estos últimos cuatro años las JTI han
+            vuelto a ser presenciales y han sido todo un éxito. ¡Que esperamos
+            que se repita en esta {EDITION_ORDINAL} edición!
           </DescriptionText>
           <br />
           <br />
@@ -135,12 +143,17 @@ const FAQs = () => {
             </Highlight>
           </DescriptionText>
           <DescriptionText>
-            Nos puedes hacer llegar tus sugerencias a través de&nbsp;
-          <DescriptionLink href="https://docs.google.com/forms/d/e/1FAIpQLScGIATbNlKSMcNbJ0NX7-Z1oJi61V18wM9PyBT51cteJteNIQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">
-            este formulario
-          </DescriptionLink>
+            Nos puedes hacer llegar tus sugerencias a través de&nbsp;{" "}
+            <DescriptionLink
+              href="https://docs.google.com/forms/d/e/1FAIpQLScGIATbNlKSMcNbJ0NX7-Z1oJi61V18wM9PyBT51cteJteNIQ/viewform?usp=publish-editor"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {" "}
+              este formulario{" "}
+            </DescriptionLink>{" "}
             &nbsp;y estamos disponibles en nuestras redes sociales y nuestro
-            correo jtiesit@ull.edu.es para cualquier duda o consulta.
+            correo {CONTACT_EMAIL} para cualquier duda o consulta.
           </DescriptionText>
           <AlignedDiv>
             <Hexagons>

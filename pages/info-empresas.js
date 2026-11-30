@@ -1,6 +1,14 @@
 import Layout from "@components/layouts/MainLayout";
 import styled from "@emotion/styled";
 import { Container } from "@mui/material";
+import {
+  EDITION,
+  EVENT_DATES_TEXT,
+  EVENT_NAME,
+  UNIVERSITY_NAME,
+  VENUE_NAME,
+  VENUE_SHORT_NAME,
+} from "data/config";
 
 const Info = () => {
   return (
@@ -37,26 +45,23 @@ const Info = () => {
             <br />
             <Category>Fechas y ubicación</Category>
             <DescriptionText>
-              Las VIII Jornadas Técnicas de Ingeniería tendrán lugar los días 10
-              y 11 de diciembre de 2026 en la Escuela Superior de Ingeniería y
-              Tecnología (ESIT) de la Universidad de La Laguna (ULL), Tenerife,
-              Islas Canarias.
+              Las {EDITION} {EVENT_NAME} tendrán lugar los días{" "}
+              {EVENT_DATES_TEXT} en la {VENUE_NAME} ({VENUE_SHORT_NAME}) de la{" "}
+              {UNIVERSITY_NAME} (ULL), Tenerife, Islas Canarias.
             </DescriptionText>
             <br />
             <Category>Organización</Category>
             <DescriptionText>
-              Las Jornadas Técnicas de Ingeniería están organizadas por el
-              propio estudiantado universitario de las cuatro ingenierías de la
-              ESIT de la Universidad de La Laguna, con el apoyo y colaboración
-              de la Escuela Superior de Ingeniería y Tecnología de la
-              Universidad de La Laguna.
+              Las {EVENT_NAME} están organizadas por el propio estudiantado
+              universitario de las cuatro ingenierías de la {VENUE_SHORT_NAME}{" "}
+              de la {UNIVERSITY_NAME}, con el apoyo y colaboración de la{" "}
+              {VENUE_NAME} de la {UNIVERSITY_NAME}.
             </DescriptionText>
             <br />
             <Category>Ingenierías</Category>
             <DescriptionText>
               El evento se desarrolla sobre las cuatro ingenierías que se
-              imparten en la Escuela Superior de Ingeniería y Tecnología de la
-              ULL:
+              imparten en la {VENUE_NAME} de la ULL:
             </DescriptionText>
             <br />
             <ul>
@@ -97,8 +102,8 @@ const Info = () => {
               </DescriptionListElement>
               <DescriptionListElement>
                 Tiene total libertad para entrar y salir de la JTI y podrán
-                almorzar cuando estimen oportuno. La ESIT dispone de una
-                Cafetería en la misma planta.
+                almorzar cuando estimen oportuno. La {VENUE_SHORT_NAME} dispone
+                de una Cafetería en la misma planta.
               </DescriptionListElement>
               <DescriptionListElement>
                 La hora en la que se estima máxima afluencia de estudiantes es a
@@ -114,8 +119,8 @@ const Info = () => {
               </DescriptionListElement>
               <DescriptionListElement>
                 En el stand se incluyen dos sillas, una mesa y un punto de
-                corriente con regleta facilitada por la ESIT. Si no van a hacer
-                uso de la mesa, se retirará.
+                corriente con regleta facilitada por la {VENUE_SHORT_NAME}. Si
+                no van a hacer uso de la mesa, se retirará.
               </DescriptionListElement>
               <DescriptionListElement>
                 Por parte de la organización realizaremos cada uno de los días
@@ -137,12 +142,12 @@ const Info = () => {
             <br />
             <Category>Actividades</Category>
             <DescriptionText>
-              Otro de los múltiples objetivos de las Jornadas Técnicas de
-              Ingeniería es la unión entre estudiantes, para ello proponemos
-              llevar a cabo una serie de dinámicas que favorezcan la integración
-              de los estudiantes de los grados de ingeniería de la ESIT. Además,
-              estas actividades buscarán hacer el evento más atractivo y
-              aumentar la asistencia y participación.
+              Otro de los múltiples objetivos de las {EVENT_NAME} es la unión
+              entre estudiantes, para ello proponemos llevar a cabo una serie de
+              dinámicas que favorezcan la integración de los estudiantes de los
+              grados de ingeniería de la {VENUE_SHORT_NAME}. Además, estas
+              actividades buscarán hacer el evento más atractivo y aumentar la
+              asistencia y participación.
             </DescriptionText>
             <DescriptionText>
               El concurso del Mejor Stand que se llevará acabo ambos días del
@@ -193,10 +198,9 @@ const Info = () => {
             <br />
             <Category>Agradecimientos</Category>
             <DescriptionText>
-              Desde el equipo organizador de las VIII Jornadas Técnicas de
-              Ingeniería agradecemos a todas aquellas entidades y empresas que
-              colaboran, participan y/o aportan al evento apostando por el
-              talento joven.
+              Desde el equipo organizador de las {EDITION} {EVENT_NAME}{" "}
+              agradecemos a todas aquellas entidades y empresas que colaboran,
+              participan y/o aportan al evento apostando por el talento joven.
             </DescriptionText>
             <AlignedDiv>
               <Hexagons>

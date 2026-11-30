@@ -2,6 +2,7 @@ import { styled } from "@mui/material/styles";
 import Image from "next/image";
 import { Container } from "@mui/material";
 import Grid from "@mui/material/GridLegacy";
+import { EVENT_DATES, EVENT_NAME } from "data/config";
 
 const InfoJTI = ({ title, desc }) => {
   return (
@@ -36,10 +37,10 @@ const InfoJTI = ({ title, desc }) => {
             <AlignedDiv>
               <JustP>
                 {" "}
-                Las Jornadas Técnicas de Ingeniería se realizan de forma anual
-                por estudiantes universitarios, y están destinadas a ellos; pese
-                a ser un evento de libre acceso. Es completamente gratuito, y
-                además cuenta con muchos posibles premios.
+                Las {EVENT_NAME} se realizan de forma anual por estudiantes
+                universitarios, y están destinadas a ellos; pese a ser un evento
+                de libre acceso. Es completamente gratuito, y además cuenta con
+                muchos posibles premios.
               </JustP>
             </AlignedDiv>
           </Grid>
@@ -75,7 +76,7 @@ const InfoJTI = ({ title, desc }) => {
               />
             </AlignedDiv>
             <AlignedDiv>
-              <JustTitle>10 y 11 de Diciembre</JustTitle>
+              <JustTitle>{EVENT_DATES}</JustTitle>
             </AlignedDiv>
             <AlignedDiv>
               <JustP>

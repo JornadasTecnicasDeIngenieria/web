@@ -1,6 +1,7 @@
 import styled from "@emotion/styled";
 import { Container } from "@mui/material";
 import Grid from "@mui/material/GridLegacy";
+import { VENUE_MAP_URL, VENUE_NAME } from "data/config";
 
 const Locate = () => {
   return (
@@ -19,9 +20,9 @@ const Locate = () => {
         </AlignedDiv>
         <AlignedDiv>
           <JustP>
-            Asistir al evento es realmente sencillo. Basta con ir a la Escuela
-            Superior de Ingeniería y Tecnología. ¡Te esperamos! Si no sabes
-            llegar, aquí tienes el mapa:
+            Asistir al evento es realmente sencillo. Basta con ir a la{" "}
+            {VENUE_NAME}. ¡Te esperamos! Si no sabes llegar, aquí tienes el
+            mapa:
           </JustP>
         </AlignedDiv>
 
@@ -29,7 +30,7 @@ const Locate = () => {
           <Grid item xs={12} sm={12} md={6} lg={12}>
             <AlignedDiv>
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.8843542963173!2d-16.324075784507027!3d28.483029197581732!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc41cda3fa06883d%3A0x16fb5f572e86cb7f!2sEscuela%20Superior%20de%20Ingenier%C3%ADa%20y%20Tecnolog%C3%ADa!5e0!3m2!1ses!2ses!4v1644091084494!5m2!1ses!2ses"
+                src={VENUE_MAP_URL}
                 width="600"
                 height="450"
                 style={{ border: 0 }}

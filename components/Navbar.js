@@ -3,8 +3,9 @@ import Toolbar from "@mui/material/Toolbar";
 import styled from "@emotion/styled";
 import Link from "next/link";
 import { NavDropdown } from "react-bootstrap";
+import { EVENT_LINKS, FAQ_LINK, MAIN_LINKS } from "data/config";
 
-const Navbar = ({ navLinks }) => {
+const Navbar = () => {
   return (
     <Toolbar
       component="nav"
@@ -13,29 +14,20 @@ const Navbar = ({ navLinks }) => {
       }}
     >
       <Stack direction="row" spacing={4}>
-        <Link href="/stands" legacyBehavior passHref>
-          <NavbarLink className="nav-link">Stands</NavbarLink>
-        </Link>
-        <Link href="/actividades" legacyBehavior passHref>
-          <NavbarLink className="nav-link">Actividades</NavbarLink>
-        </Link>
-        <Link href="/sorteos" legacyBehavior passHref>
-          <NavbarLink className="nav-link">Sorteos</NavbarLink>
-        </Link>
+        {MAIN_LINKS.map(({ title, path }) => (
+          <Link href={path} key={path} legacyBehavior passHref>
+            <NavbarLink className="nav-link">{title}</NavbarLink>
+          </Link>
+        ))}
         <NavDropdown title="El evento" id="collasible-nav-dropdown">
-          <NavDropdown.Item href="/mascota">Nuestra mascota</NavDropdown.Item>
-          <NavDropdown.Item href="/organizadores">
-            Organizadores
-          </NavDropdown.Item>
-          <NavDropdown.Item href="/patrocinadores">
-            Patrocinadores
-          </NavDropdown.Item>
-          <NavDropdown.Item href="/info-empresas">
-            Info empresas
-          </NavDropdown.Item>
+          {EVENT_LINKS.map(({ title, path }) => (
+            <NavDropdown.Item href={path} key={path}>
+              {title}
+            </NavDropdown.Item>
+          ))}
         </NavDropdown>
-        <Link href="/faqs" legacyBehavior passHref>
-          <NavbarLink className="nav-link">FAQs</NavbarLink>
+        <Link href={FAQ_LINK.path} legacyBehavior passHref>
+          <NavbarLink className="nav-link">{FAQ_LINK.title}</NavbarLink>
         </Link>
       </Stack>
     </Toolbar>

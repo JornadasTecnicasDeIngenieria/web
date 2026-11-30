@@ -8,17 +8,9 @@ import Image from "next/image";
 import StyledLink from "@components/StyledLink";
 import Navbar from "./Navbar";
 import SideDrawer from "./SideDrawer";
+import { EVENT_LINKS, FAQ_LINK, MAIN_LINKS } from "data/config";
 
-export const navLinks = [
-  { title: `Stands`, path: `/stands` },
-  { title: `Actividades`, path: `/actividades` },
-  { title: `Sorteos`, path: `/sorteos` },
-  { title: `Nuestra mascota`, path: `/mascota` },
-  { title: `Organizadores`, path: `/organizadores` },
-  { title: `Patrocinadores`, path: `/patrocinadores` },
-  { title: `Info Empresas`, path: `/info-empresas` },
-  { title: `FAQs`, path: `/faqs` },
-];
+const navLinks = [...MAIN_LINKS, ...EVENT_LINKS, FAQ_LINK];
 
 const Header = () => {
   return (
@@ -51,7 +43,7 @@ const Header = () => {
               />
             </PadDiv>
           </StyledLink>
-          <Navbar navLinks={navLinks} />
+          <Navbar />
           <SideDrawer navLinks={navLinks} />
         </Container>
       </Toolbar>

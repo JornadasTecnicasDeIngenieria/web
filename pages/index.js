@@ -4,6 +4,7 @@ import Axis from "@components/home/Axis";
 import Locate from "@components/home/Locate";
 import Landing from "@components/Landing";
 import Layout from "@layouts/MainLayout";
+import { EVENT_NAME } from "data/config";
 
 const Homepage = () => {
   return (
@@ -11,7 +12,7 @@ const Homepage = () => {
       <Landing
         imgSrc="/images/front_page.png"
         imgAlt="JTI"
-        title="Jornadas Técnicas de Ingeniería"
+        title={EVENT_NAME}
         subtitle="Innovación en Acción"
       />
       <InfoJTI />

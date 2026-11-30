@@ -1,5 +1,6 @@
 import styled from "@emotion/styled";
 import { Opacity } from "@mui/icons-material";
+import { DAY_ONE_DATE, DAY_TWO_DATE } from "data/config";
 
 export const TableSorteoStands = () => {
   return (
@@ -11,8 +12,8 @@ export const TableSorteoStands = () => {
           </tr>
 
           <tr>
-            <TableHeader colSpan={2}>10 de diciembre</TableHeader>
-            <TableHeader colSpan={2}>11 de diciembre</TableHeader>
+            <TableHeader colSpan={2}>{DAY_ONE_DATE}</TableHeader>
+            <TableHeader colSpan={2}>{DAY_TWO_DATE}</TableHeader>
           </tr>
 
           <tr>

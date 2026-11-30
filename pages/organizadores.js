@@ -13,6 +13,7 @@ import {
   organizadores_actividades,
   organizadores_diseno_redes_sociales,
 } from "data/organizadores_anteriores";
+import { EDITION } from "data/config";
 
 const Organizadores = () => {
   return (
@@ -22,7 +23,7 @@ const Organizadores = () => {
           <br />
           <br />
           <AlignedDiv>
-            <Title>Gestión (Edición VIII)</Title>
+            <Title>Gestión (Edición {EDITION})</Title>
           </AlignedDiv>
           <br />
           <AlignedDiv>
