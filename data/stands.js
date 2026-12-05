@@ -2,7 +2,7 @@
  * JTI - Jornadas Técnicas de Ingeniería
  *
  * @author Enrique Gómez Díaz
- * @date 29/11/2026
+ * @date 05/12/2026
  * @brief Distribución de los stands de la VIII edición:
  *        d1 es el jueves 10 y d2 el viernes 11 de diciembre.
  */
@@ -10,15 +10,15 @@
 export const stands = [
   {
     stand: "S01",
-    d1: "Applus+",
+    d1: "Kivel Green",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
-        value: false,
+        value: true,
       },
       {
         ingenieria: "electronica",
-        value: false,
+        value: true,
       },
       {
         ingenieria: "mecanica",
@@ -26,11 +26,11 @@ export const stands = [
       },
       {
         ingenieria: "quimica",
-        value: true,
+        value: false,
       },
     ],
-    d1_practicas: false,
-    d2: "JTI",
+    d1_practicas: true,
+    d2: "REDEIA",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -73,7 +73,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "REE",
+    d2: "Applus+",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -85,11 +85,11 @@ export const stands = [
       },
       {
         ingenieria: "mecanica",
-        value: false,
+        value: true,
       },
       {
         ingenieria: "quimica",
-        value: false,
+        value: true,
       },
     ],
     d2_practicas: false,
@@ -116,7 +116,7 @@ export const stands = [
       },
     ],
     d1_practicas: true,
-    d2: "PROGRAMA INGENIA",
+    d2: "Programa INGENIA",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -182,7 +182,7 @@ export const stands = [
   },
   {
     stand: "S05",
-    d1: "INSITECA INGENIEROS S.L.",
+    d1: "INSITECA Ingenieros",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -201,8 +201,8 @@ export const stands = [
         value: false,
       },
     ],
-    d1_practicas: true,
-    d2: "ATLANTIS TECNOLOGÍA Y SISTEMAS",
+    d1_practicas: false,
+    d2: "Atlantis Tecnología y Sistemas",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -221,11 +221,11 @@ export const stands = [
         value: false,
       },
     ],
-    d2_practicas: false,
+    d2_practicas: true,
   },
   {
     stand: "S06",
-    d1: "ELECNOR",
+    d1: "Elecnor",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -268,7 +268,7 @@ export const stands = [
   },
   {
     stand: "S07",
-    d1: "Compañía Cervecera de Canarias SA",
+    d1: "Compañía Cervecera de Canarias",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -287,8 +287,8 @@ export const stands = [
         value: true,
       },
     ],
-    d1_practicas: true,
-    d2: "ACADEVI Asociación Canaria de Videojuegos",
+    d1_practicas: false,
+    d2: "ACADEVI",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -311,7 +311,7 @@ export const stands = [
   },
   {
     stand: "S08",
-    d1: "Canarias Submarine Link S.L.U. (Canalink)",
+    d1: "Canalink",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -331,7 +331,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "CONGRESOS (CESINF - CESIND)",
+    d2: "Congresos CESINF - CESIND",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -354,7 +354,7 @@ export const stands = [
   },
   {
     stand: "S09",
-    d1: "ICOD SYSTEMS",
+    d1: "ICOD Systems",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -416,7 +416,7 @@ export const stands = [
         value: false,
       },
     ],
-    d1_practicas: false,
+    d1_practicas: true,
     d2: "DataX Intelligence",
     d2_ingenierias: [
       {
@@ -436,7 +436,7 @@ export const stands = [
         value: false,
       },
     ],
-    d2_practicas: false,
+    d2_practicas: true,
   },
   {
     stand: "S11",
@@ -459,7 +459,7 @@ export const stands = [
         value: false,
       },
     ],
-    d1_practicas: false,
+    d1_practicas: true,
     d2: "PwC",
     d2_ingenierias: [
       {
@@ -502,7 +502,7 @@ export const stands = [
         value: false,
       },
     ],
-    d1_practicas: false,
+    d1_practicas: true,
     d2: "ALTIA",
     d2_ingenierias: [
       {
@@ -526,7 +526,7 @@ export const stands = [
   },
   {
     stand: "S13",
-    d1: "EJÉRCITO DE TIERRA. MANDO DE CANARIAS",
+    d1: "Ejército de Tierra (Canarias)",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -546,7 +546,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "EJÉRCITO DE TIERRA. MANDO DE CANARIAS",
+    d2: "Ejército de Tierra (Canarias)",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -588,7 +588,7 @@ export const stands = [
         value: false,
       },
     ],
-    d1_practicas: false,
+    d1_practicas: true,
     d2: "BeAmbassador",
     d2_ingenierias: [
       {
@@ -608,11 +608,11 @@ export const stands = [
         value: false,
       },
     ],
-    d2_practicas: false,
+    d2_practicas: true,
   },
   {
     stand: "S15",
-    d1: "WOOPTIX S.L.",
+    d1: "Wooptix",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -632,7 +632,7 @@ export const stands = [
       },
     ],
     d1_practicas: true,
-    d2: "CANARAGUA",
+    d2: "Canaragua",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -675,7 +675,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "Autoridad Portuaria de Santa Cruz de Tenerife",
+    d2: "Autoridad Portuaria de S/C de Tfe.",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -698,7 +698,7 @@ export const stands = [
   },
   {
     stand: "S17",
-    d1: "SCHREIBER FOODS CANARIAS",
+    d1: "Schreiber Foods Canarias",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -803,8 +803,8 @@ export const stands = [
         value: false,
       },
     ],
-    d1_practicas: false,
-    d2: "TEIDESAT",
+    d1_practicas: true,
+    d2: "Teidesat",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -827,7 +827,7 @@ export const stands = [
   },
   {
     stand: "S20",
-    d1: "Colegio Oficial de Ingenieros Técnicos Industriales de Santa Cruz de Tenerife",
+    d1: "COITITF",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -847,7 +847,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "Colegio Oficial de Ingenieros Técnicos Industriales de Santa Cruz de Tenerife",
+    d2: "COITITF",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -870,7 +870,7 @@ export const stands = [
   },
   {
     stand: "S21",
-    d1: "Fundación General de la Universidad de la Laguna (FGULL)",
+    d1: "FGULL",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -913,7 +913,7 @@ export const stands = [
   },
   {
     stand: "S22",
-    d1: "ITER - Instituto Tecnológico y de Energías Renovables",
+    d1: "ITER",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -933,7 +933,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "EFFICO SERVICIOS",
+    d2: "Effico Servicios",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -976,7 +976,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "ACID TANGO",
+    d2: "Acid Tango",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -995,11 +995,11 @@ export const stands = [
         value: false,
       },
     ],
-    d2_practicas: false,
+    d2_practicas: true,
   },
   {
     stand: "S24",
-    d1: "Omnia Infosys, 07 Globalan y Nartex Software",
+    d1: "Omnia Infosys / 07 Globalan / Nartex",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -1038,11 +1038,11 @@ export const stands = [
         value: false,
       },
     ],
-    d2_practicas: false,
+    d2_practicas: true,
   },
   {
     stand: "S25",
-    d1: "Cátedra CEOE Tenerife - ULL Empresa y Relaciones Laborales",
+    d1: "Cátedra CEOE Tenerife - ULL",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -1062,7 +1062,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "Cátedra BOB - Big Data, Open Data y Blockchain Cajasiete-ULL",
+    d2: "Cátedra BOB Cajasiete-ULL",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -1085,7 +1085,7 @@ export const stands = [
   },
   {
     stand: "S26",
-    d1: "GRUPO DISA",
+    d1: "Grupo DISA",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -1104,7 +1104,7 @@ export const stands = [
         value: true,
       },
     ],
-    d1_practicas: false,
+    d1_practicas: true,
     d2: "IPLAN Gestión Integral",
     d2_ingenierias: [
       {
@@ -1148,7 +1148,7 @@ export const stands = [
       },
     ],
     d1_practicas: false,
-    d2: "Bigdatarenovables",
+    d2: "BigDataRenovables",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -1167,11 +1167,11 @@ export const stands = [
         value: false,
       },
     ],
-    d2_practicas: false,
+    d2_practicas: true,
   },
   {
     stand: "S28",
-    d1: "Parque Científico y Tecnológico de Tenerife",
+    d1: "Parque Científico y Tecnológico",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -1214,11 +1214,11 @@ export const stands = [
   },
   {
     stand: "S29",
-    d1: "KIVEL GREEN, S.L.",
+    d1: "COII",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
-        value: true,
+        value: false,
       },
       {
         ingenieria: "electronica",
@@ -1230,11 +1230,11 @@ export const stands = [
       },
       {
         ingenieria: "quimica",
-        value: false,
+        value: true,
       },
     ],
     d1_practicas: false,
-    d2: "Colegio Oficial de Ingenieros Industriales (COII)",
+    d2: "COII",
     d2_ingenierias: [
       {
         ingenieria: "informatica",
@@ -1242,22 +1242,22 @@ export const stands = [
       },
       {
         ingenieria: "electronica",
-        value: false,
+        value: true,
       },
       {
         ingenieria: "mecanica",
-        value: false,
+        value: true,
       },
       {
         ingenieria: "quimica",
-        value: false,
+        value: true,
       },
     ],
     d2_practicas: false,
   },
   {
     stand: "S30",
-    d1: "Cenit Consultoría Estratégica de Negocio IT",
+    d1: "Cenit Consultoría IT",
     d1_ingenierias: [
       {
         ingenieria: "informatica",
@@ -1276,7 +1276,7 @@ export const stands = [
         value: false,
       },
     ],
-    d1_practicas: false,
+    d1_practicas: true,
     d2: "",
     d2_ingenierias: [
       {

@@ -2,7 +2,7 @@
  * JTI - Jornadas Técnicas de Ingeniería
  *
  * @author Enrique Gómez Díaz
- * @date 29/11/2026
+ * @date 05/12/2026
  * @brief Patrocinadores y colaboradores de la VIII edición.
  */
 
@@ -45,6 +45,13 @@ export const patrocinadores = [
   {
     src: "/images/patrocinadores/tagua.png",
     alt: "Tagua",
+    width: 1000,
+    height: 1000,
+    types: "platino",
+  },
+  {
+    src: "/images/patrocinadores/redeia.png",
+    alt: "Red Eléctrica (REDEIA)",
     width: 1000,
     height: 1000,
     types: "platino",

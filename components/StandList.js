@@ -1,3 +1,11 @@
+/**
+ * JTI - Jornadas Técnicas de Ingeniería
+ *
+ * @author Enrique Gómez Díaz
+ * @date 05/12/2026
+ * @brief Tablas con la distribución de los stands de cada día.
+ */
+
 import styled from "@emotion/styled";
 import { DAY_ONE_LABEL, DAY_TWO_LABEL } from "data/config";
 
@@ -112,7 +120,8 @@ const TH = styled.th`
   font-size: 1rem;
 
   @media (max-width: 800px) {
-    font-size: 1rem;
+    padding: 0.5rem 0.25rem;
+    font-size: 0.8rem;
   }
 `;
 
@@ -127,7 +136,8 @@ const TD = styled.td`
   font-size: 1.1rem;
 
   @media (max-width: 800px) {
-    font-size: 1rem;
+    padding: 0.5rem 0.25rem;
+    font-size: 0.9rem;
   }
 `;
 
@@ -142,8 +152,9 @@ const TDH = styled.td`
   color: #3c3c54;
 
   @media (max-width: 800px) {
-    padding: 0.6rem;
-    font-size: 0.9rem;
+    padding: 0.5rem 0.25rem;
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
   }
 `;
 
@@ -162,8 +173,9 @@ const StyledImage = styled.img`
   height: auto;
 
   @media (max-width: 800px) {
+    /* Safari de iOS estira las filas si se usa una altura en % dentro de una celda */
     width: 50%;
-    height: 50%;
-    object-fit: contain;
+    height: auto;
+    aspect-ratio: 1;
   }
 `;

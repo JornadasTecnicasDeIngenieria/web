@@ -1,3 +1,11 @@
+/**
+ * JTI - Jornadas Técnicas de Ingeniería
+ *
+ * @author Enrique Gómez Díaz
+ * @date 05/12/2026
+ * @brief Tablas de premios y horarios de las actividades.
+ */
+
 import styled from "@emotion/styled";
 import { Opacity } from "@mui/icons-material";
 import { DAY_ONE_DATE, DAY_TWO_DATE } from "data/config";
@@ -148,17 +156,21 @@ export const TableCompeticionArcade = () => {
   );
 };
 
+/**
+ * @brief Tabla con los premios de los cuestionarios.
+ * @return Tabla de premios
+ */
 export const TableTrivial = () => {
   return (
     <TableContainer>
       <ScrollableTable>
         <tbody>
           <tr>
-            <TableTitle colSpan={4}>Premios de los Trivials</TableTitle>
+            <TableTitle colSpan={4}>Premios de los Cuestionarios</TableTitle>
           </tr>
 
           <tr>
-            <TableItem colSpan={4}>Merchandising JTI</TableItem>
+            <TableItem colSpan={4}>Por definir</TableItem>
           </tr>
         </tbody>
       </ScrollableTable>
@@ -179,10 +191,10 @@ export const TableHorarioTrivial = () => {
             <TableItem colSpan={2}>11:00</TableItem>
           </tr>
           <tr>
-            <TableItem colSpan={2}>15:30</TableItem>
+            <TableItem colSpan={2}>15:00</TableItem>
           </tr>
           <tr>
-            <TableItem colSpan={2}>17:30</TableItem>
+            <TableItem colSpan={2}>17:00</TableItem>
           </tr>
         </tbody>
       </ScrollableTable>
@@ -216,23 +228,11 @@ export const TableHorarioEscapeRoom = () => {
       <ScrollableTable>
         <tbody>
           <tr>
-            <TableTitle colSpan={2}>Horario</TableTitle>
+            <TableTitle colSpan={2}>Horario de los turnos</TableTitle>
           </tr>
 
           <tr>
-            <TableItem colSpan={2}>10:00 - 11:00</TableItem>
-          </tr>
-          <tr>
-            <TableItem colSpan={2}>12:00 - 13:00</TableItem>
-          </tr>
-          <tr>
-            <TableItem colSpan={2}>14:00 - 15:00</TableItem>
-          </tr>
-          <tr>
-            <TableItem colSpan={2}>16:00 - 17:00</TableItem>
-          </tr>
-          <tr>
-            <TableItem colSpan={2}>18:00 - 19:00</TableItem>
+            <TableItem colSpan={2}>Por definir</TableItem>
           </tr>
         </tbody>
       </ScrollableTable>
@@ -253,32 +253,6 @@ export const TableConcursoStands = () => {
 
           <tr>
             <TableItem colSpan={2}></TableItem>
-          </tr>
-        </tbody>
-      </ScrollableTable>
-    </TableContainer>
-  );
-};
-
-export const TableVideojuegos = () => {
-  return (
-    <TableContainer>
-      <ScrollableTable>
-        <tbody>
-          <tr>
-            <th></th>
-            <TableTitle colSpan={2}>
-              Premios del Torneo de Videojuegos
-            </TableTitle>
-          </tr>
-          <tr>
-            <th></th>
-            <TableHeader colSpan={1}>League of Legends</TableHeader>
-          </tr>
-
-          <tr>
-            <TableTitle colSpan={1}>1º</TableTitle>
-            <TableItem colSpan={1}>50€ de RP</TableItem>
           </tr>
         </tbody>
       </ScrollableTable>
