@@ -1,0 +1,8 @@
+# JTI - Jornadas Técnicas de Ingeniería
+#
+# @author Enrique Gómez Díaz
+# @date 05/12/2026
+# @brief Configuración de compilación en Netlify. Next.js necesita Node 20.9 o superior.
+
+[build.environment]
+  NODE_VERSION = "22"

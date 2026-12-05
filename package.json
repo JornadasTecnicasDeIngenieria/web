@@ -16,14 +16,14 @@
     "@mui/material": "^7.3.8",
     "@vercel/analytics": "^1.6.1",
     "bootstrap": "^5.3.8",
-    "next": "^16.2.6",
+    "next": "^16.5.0",
     "react": "^19.2.6",
     "react-bootstrap": "^2.10.10"
   },
   "devDependencies": {
-    "baseline-browser-mapping": "^2.10.29",
+    "baseline-browser-mapping": "^2.11.42",
     "eslint": "^9.39.2",
-    "eslint-config-next": "^16.2.6",
+    "eslint-config-next": "^16.5.0",
     "eslint-config-prettier": "^10.1.8",
     "prettier": "^3.8.3"
   },
