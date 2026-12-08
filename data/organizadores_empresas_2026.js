@@ -2,7 +2,7 @@
  * JTI - Jornadas Técnicas de Ingeniería
  *
  * @author Enrique Gómez Díaz
- * @date 29/11/2026
+ * @date 08/12/2026
  * @brief Organizadores de Empresas de la VIII edición.
  */
 
@@ -134,6 +134,10 @@ export const organizadores_empresas_2026 = [
     image: "/images/organizadores/placeholder.png",
     categories: ["Mecánica"],
     social: [
+      {
+        tag: "Linkedin",
+        url: "https://www.linkedin.com/in/jorge-mart%C3%ADn-d%C3%A9niz-47a26344a",
+      },
       {
         tag: "ContactMail",
         url: "jorgemartindeniz@gmail.com",
