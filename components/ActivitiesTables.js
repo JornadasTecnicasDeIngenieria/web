@@ -10,6 +10,10 @@ import styled from "@emotion/styled";
 import { Opacity } from "@mui/icons-material";
 import { DAY_ONE_DATE, DAY_TWO_DATE } from "data/config";
 
+const FORMULARIO_ESCAPE_ROOM =
+  "https://docs.google.com/forms/d/" +
+  "1mC5ep2pA-5A2PwTcR2w1YTotuy_v25KZ6K-4twpMODs/viewform";
+
 export const TableSorteoStands = () => {
   return (
     <TableContainer>
@@ -222,7 +226,14 @@ export const TableEscapeRoom = () => {
   );
 };
 
+/**
+ * @brief Tabla con los turnos del escape room (cada 2 horas, los dos días)
+ *        y el enlace al formulario de reserva.
+ * @return Tabla de horarios
+ */
 export const TableHorarioEscapeRoom = () => {
+  const turnos = ["11:00", "13:00", "15:00", "17:00"];
+
   return (
     <TableContainer>
       <ScrollableTable>
@@ -232,7 +243,27 @@ export const TableHorarioEscapeRoom = () => {
           </tr>
 
           <tr>
-            <TableItem colSpan={2}>Por definir</TableItem>
+            <TableHeader>{DAY_ONE_DATE}</TableHeader>
+            <TableHeader>{DAY_TWO_DATE}</TableHeader>
+          </tr>
+
+          {turnos.map((hora) => (
+            <tr key={hora}>
+              <TableItem>{hora}</TableItem>
+              <TableItem>{hora}</TableItem>
+            </tr>
+          ))}
+
+          <tr>
+            <TableItem colSpan={2}>
+              <TableLink
+                href={FORMULARIO_ESCAPE_ROOM}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Reserva tu turno aquí
+              </TableLink>
+            </TableItem>
           </tr>
         </tbody>
       </ScrollableTable>
@@ -278,6 +309,11 @@ const TableHeader = styled.td`
   color: white;
   border: 5px solid #3c3c54;
   font-size: 1.3rem;
+`;
+
+const TableLink = styled.a`
+  color: inherit;
+  text-decoration: underline;
 `;
 
 const TableItem = styled.td`
