@@ -174,7 +174,9 @@ export const TableTrivial = () => {
           </tr>
 
           <tr>
-            <TableItem colSpan={4}>Por definir</TableItem>
+            <TableItem colSpan={4}>
+              Auriculares Xiaomi Redmi Buds 6 Play
+            </TableItem>
           </tr>
         </tbody>
       </ScrollableTable>
